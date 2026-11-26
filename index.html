@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q1 2027 CEO Planning Kit | Consulting with AJR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#9895d3;--deep:#5e5aa8;--gold:#d09963;--lav:#efeefa;--ink:#2b2b33;--grey:#6b6b78;--line:#dddcf0}
+*{box-sizing:border-box}
+body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px 80px}
+.topbar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);padding:12px 24px;display:flex;align-items:center;gap:16px}
+.topbar .brand{font-size:11px;letter-spacing:.18em;font-weight:700;color:var(--gold);white-space:nowrap}
+.prog{flex:1;height:10px;background:var(--lav);border-radius:6px;overflow:hidden}
+.prog span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--purple),var(--gold));transition:width .3s}
+.pct{font-size:13px;font-weight:700;color:var(--deep);min-width:44px}
+button{font-family:inherit;cursor:pointer;border:0;border-radius:8px;padding:9px 14px;font-weight:700;font-size:13px}
+.btn-pdf{background:var(--deep);color:#fff}.btn-clear{background:#fff;color:var(--grey);border:1px solid var(--line)}
+header.hero{padding:56px 0 28px;border-bottom:2px solid var(--gold);margin-bottom:28px}
+.aisle{font-size:12px;letter-spacing:.2em;color:var(--gold);font-weight:700}
+h1{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;font-size:52px;line-height:1.08;color:var(--deep);margin:10px 0 14px}
+.sub{color:var(--grey);font-size:17px;max-width:680px}
+h2{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;font-size:34px;color:var(--deep);margin:56px 0 6px}
+h2+.rule{height:2px;background:var(--gold);width:80px;margin-bottom:18px}
+.bar{background:var(--lav);border-left:6px solid var(--purple);padding:10px 16px;font-weight:700;color:var(--deep);margin:26px 0 12px;border-radius:0 6px 6px 0}
+.callout{border:2px solid var(--gold);border-radius:10px;padding:16px 20px;margin:18px 0}
+.callout b.t{color:var(--gold);display:block;margin-bottom:4px}
+.quote{background:var(--deep);color:#fff;border-radius:10px;padding:26px;text-align:center;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:22px;margin:20px 0}
+label.f{display:block;font-weight:700;color:var(--deep);font-size:14px;margin:14px 0 4px}
+textarea,input[type=text],input[type=number],input[type=date],select{width:100%;font-family:inherit;font-size:15px;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:#fff}
+textarea{min-height:76px;resize:vertical}
+textarea:focus,input:focus,select:focus{outline:2px solid var(--purple);border-color:var(--purple)}
+.filled{background:#fbfbfe}
+table{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:14px}
+th{background:var(--purple);color:#fff;text-align:left;padding:9px 10px;font-weight:700}
+td{border:1px solid var(--line);padding:6px;vertical-align:top}
+td input,td select,td textarea{border:0;padding:6px;border-radius:4px;font-size:14px}
+td.c{text-align:center}
+input[type=radio],input[type=checkbox]{width:20px;height:20px;accent-color:var(--deep);cursor:pointer}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 16px}
+.scroll{overflow-x:auto}
+.sc td input{min-width:46px;text-align:center}
+.status{font-weight:700}
+.saved{font-size:12px;color:var(--grey);min-width:70px}
+footer{margin-top:60px;border-top:1px solid var(--line);padding-top:18px;text-align:center;color:var(--grey);font-size:13px}
+footer .tag{font-family:'Playfair Display',Georgia,serif;font-style:italic;color:var(--purple);font-size:18px;display:block;margin-bottom:6px}
+@media (max-width:700px){h1{font-size:38px}.grid2,.grid3{grid-template-columns:1fr}.topbar .brand{display:none}}
+@media print{.topbar{display:none}body{font-size:12px}h2{margin-top:28px;break-after:avoid}.bar,.callout,table{break-inside:avoid}textarea{min-height:0;border:1px solid #ccc}header.hero{padding-top:10px}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand">THE SYSTEMS SUPERMARKET</span>
+  <div class="prog"><span id="progbar"></span></div>
+  <span class="pct" id="pct">0%</span>
+  <span class="saved" id="saved"></span>
+  <button class="btn-clear" onclick="clearAll()">Start over</button>
+  <button class="btn-pdf" onclick="window.print()">Download PDF</button>
+</div>
+<div class="wrap">
+<header class="hero">
+  <div class="aisle">AISLE 1 · FRESH FOR 2027</div>
+  <h1>Q1 2027 CEO Planning Kit</h1>
+  <p class="sub">Your 1-Year Plan, your Q1 rocks, your 90-day scorecard, and the weekly CEO review that keeps it all moving. Type right on this page. It saves as you go on this device. Click <b>Download PDF</b> to save or print your plan.</p>
+</header>
+
+<div class="quote">January is execution month. December is planning month.</div>
+<p>Most childcare owners walk into the new year with a vibe, not a plan. Then February hits, three people call out, and the "goals" are gone. This kit is the same planning rhythm I use for my own centers: decide the year, pick the few things that matter this quarter, measure them every week, and review every Friday.</p>
+
+<h2>Before You Use This: Are You Ready?</h2><div class="rule"></div>
+<p>Be honest. A plan built on a shaky floor just gives you a prettier list of fires. Check one per row.</p>
+<table id="ready"><thead><tr><th style="width:24%">Area</th><th>What "ready" looks like</th><th class="c" style="width:9%">Yes</th><th class="c" style="width:12%">Getting there</th><th class="c" style="width:9%">Not yet</th></tr></thead><tbody></tbody></table>
+<div class="callout"><b class="t">Your read</b><span id="readyMsg">Answer all six to see your read.</span></div>
+
+<h2>Look Back at 2026</h2><div class="rule"></div>
+<div class="grid3">
+  <div><label class="f">2026 revenue</label><input type="text" data-k="lb_rev" placeholder="$"></div>
+  <div><label class="f">Average enrollment %</label><input type="text" data-k="lb_enr" placeholder="%"></div>
+  <div><label class="f">Staff who left</label><input type="text" data-k="lb_turn" placeholder="#"></div>
+</div>
+<label class="f">My 3 biggest wins in 2026</label><textarea data-k="lb_wins"></textarea>
+<label class="f">What didn't work, and what I learned</label><textarea data-k="lb_lessons"></textarea>
+<label class="f">What I'm leaving in 2026 (a habit, a role I'm still in, a fear)</label><textarea data-k="lb_leave"></textarea>
+
+<h2>Your 2027 One-Year Plan</h2><div class="rule"></div>
+<div class="grid3">
+  <div><label class="f">Revenue goal</label><input type="text" data-k="yp_rev" placeholder="$"></div>
+  <div><label class="f">Profit goal</label><input type="text" data-k="yp_profit" placeholder="$ or %"></div>
+  <div><label class="f">Enrollment goal</label><input type="text" data-k="yp_enr" placeholder="% of capacity"></div>
+</div>
+<div class="grid2">
+  <div><label class="f">Payroll as % of revenue goal</label><input type="text" data-k="yp_payroll"></div>
+  <div><label class="f">Staff retention goal</label><input type="text" data-k="yp_ret"></div>
+</div>
+<label class="f">What will be true about my business on December 31, 2027? (Write it like it already happened.)</label><textarea data-k="yp_vision" style="min-height:110px"></textarea>
+<div class="bar">3 to 7 goals for 2027 · specific and measurable</div>
+<table id="goals"><thead><tr><th style="width:6%">#</th><th>Goal</th><th style="width:22%">How I'll measure it</th><th style="width:18%">Owner</th></tr></thead><tbody></tbody></table>
+
+<h2>Q1 Rocks</h2><div class="rule"></div>
+<p>A rock is a priority that must get done in the next 90 days. Three to five for the company. One to three per leader. If everything is a priority, nothing is.</p>
+<div class="callout"><b class="t">Good rock vs. vague rock</b>Vague: "Work on enrollment." Rock: "Reach 92% enrollment at both sites by March 31, with every inquiry called back within 1 hour."</div>
+<table id="rocks"><thead><tr><th style="width:5%">#</th><th>Rock (what "done" looks like)</th><th style="width:15%">Owner</th><th style="width:15%">Due</th><th style="width:16%">Status</th></tr></thead><tbody></tbody></table>
+
+<h2>90-Day Scorecard</h2><div class="rule"></div>
+<p>Five to eight numbers you look at every week. Owners report them at your weekly leadership meeting. Enter actuals weekly.</p>
+<div class="scroll"><table id="score" class="sc"><thead></thead><tbody></tbody></table></div>
+
+<h2>Weekly CEO Review</h2><div class="rule"></div>
+<p>Every Friday, 30 minutes, calendar blocked. This is the habit that turns a plan into a quarter.</p>
+<div class="bar">The Friday checklist</div>
+<table id="weekly"><tbody></tbody></table>
+<label class="f">This week's biggest win</label><textarea data-k="wk_win"></textarea>
+<label class="f">What's off track, and the one move that fixes it</label><textarea data-k="wk_off"></textarea>
+<label class="f">Next week's ONE priority</label><textarea data-k="wk_next"></textarea>
+
+<div class="callout"><b class="t">Want this built with you, not just by you?</b>The Childcare B.U.I.L.D. System™ walks you through planning, numbers, systems, team, and legacy with me over 90 days. Book a free 15-minute Best-Fit Call: letsmeet.io/aliyajohnsonroberts/15min-best-fit-call</div>
+
+<footer><span class="tag">Scale without chaos. Dare the standard.</span>Aliya Johnson-Roberts · Consulting with AJR · consultingwithajr.com<br>© 2026 Aliya Johnson-Roberts. For use inside your own business.</footer>
+</div>
+
+<script>
+var KEY='ajr_q1_2027_planner', state={};
+try{state=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){state={}}
+function esc(s){return String(s).replace(/"/g,'&quot;')}
+var ready=[['Strong systems','Your daily operations run from written procedures, not from memory.'],['Staff consistency','The same people show up, in the same rooms, most of the week.'],['Curriculum fidelity','Your teachers can carry out your curriculum the way it was designed.'],['Active supervision','Leadership is on the floor, seeing what happens, not hearing about it later.'],['Strong financials','You have a budget, you read it, and you know your monthly numbers.'],['Compliance posture','If licensing walked in today, you would be ready without scrambling.']];
+var rb=document.querySelector('#ready tbody');
+ready.forEach(function(r,i){rb.insertAdjacentHTML('beforeend','<tr><td><b>'+r[0]+'</b></td><td>'+r[1]+'</td>'+['yes','almost','no'].map(function(v){return '<td class="c"><input type="radio" name="rd'+i+'" value="'+v+'" data-k="rd'+i+'"></td>'}).join('')+'</tr>')});
+var gb=document.querySelector('#goals tbody');
+for(var i=1;i<=7;i++)gb.insertAdjacentHTML('beforeend','<tr><td class="c"><b>'+i+'</b></td><td><input type="text" data-k="g'+i+'"></td><td><input type="text" data-k="gm'+i+'"></td><td><input type="text" data-k="go'+i+'"></td></tr>');
+var kb=document.querySelector('#rocks tbody');
+for(var i=1;i<=5;i++)kb.insertAdjacentHTML('beforeend','<tr><td class="c"><b>'+i+'</b></td><td><textarea data-k="r'+i+'" style="min-height:44px"></textarea></td><td><input type="text" data-k="ro'+i+'"></td><td><input type="date" data-k="rd_'+i+'" value="2027-03-31"></td><td><select data-k="rs'+i+'" class="status"><option value="">Choose</option><option>On track</option><option>Off track</option><option>Done</option></select></td></tr>');
+var sh='<tr><th style="min-width:180px">Measure</th><th>Owner</th><th>Goal</th>';for(var w=1;w<=13;w++)sh+='<th>W'+w+'</th>';document.querySelector('#score thead').innerHTML=sh+'</tr>';
+var ex=['Enrollment % of capacity','Tours completed','Past-due balances $','Staff call-outs','Payroll % of revenue','','',''];
+var sb=document.querySelector('#score tbody');
+ex.forEach(function(m,i){var h='<tr><td><input type="text" data-k="sm'+i+'" placeholder="'+esc(m||'Add a measure')+'"></td><td><input type="text" data-k="so'+i+'" style="min-width:70px"></td><td><input type="text" data-k="sg'+i+'"></td>';for(var w=1;w<=13;w++)h+='<td><input type="text" data-k="s'+i+'_'+w+'"></td>';sb.insertAdjacentHTML('beforeend',h+'</tr>')});
+var wk=['Reviewed my scorecard numbers','Checked every Q1 rock: on track or off track','Looked at cash: this week and the next 4','Read every open family concern and staff issue','Recognized at least one staff member by name','Blocked my top priority on next week\'s calendar','Did one thing only the CEO can do (vision, relationships, growth)'];
+var wb=document.querySelector('#weekly tbody');
+wk.forEach(function(t,i){wb.insertAdjacentHTML('beforeend','<tr><td class="c" style="width:44px"><input type="checkbox" data-k="wk'+i+'"></td><td>'+t+'</td></tr>')});
+
+var fields=[].slice.call(document.querySelectorAll('[data-k]'));
+var groups={};fields.forEach(function(f){var k=f.type==='radio'?f.name:f.dataset.k;groups[k]=groups[k]||[];groups[k].push(f)});
+function load(){fields.forEach(function(f){var v=state[f.dataset.k];if(v===undefined)return;if(f.type==='radio')f.checked=(v===f.value);else if(f.type==='checkbox')f.checked=!!v;else f.value=v;})}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));document.getElementById('saved').textContent='Saved ✓'}catch(e){document.getElementById('saved').textContent='Not saved'}}
+function progress(){var keys=Object.keys(groups),done=0;keys.forEach(function(k){var g=groups[k];var ok=g.some(function(f){return f.type==='radio'||f.type==='checkbox'?f.checked:(f.value&&f.value.trim()&&!(f.type==='date'&&f.defaultValue===f.value))});if(ok)done++;g.forEach(function(f){if(f.tagName!=='INPUT'||f.type==='text')f.classList.toggle('filled',!!(f.value&&f.value.trim()))})});var p=Math.round(done/keys.length*100);document.getElementById('progbar').style.width=p+'%';document.getElementById('pct').textContent=p+'%';readyRead()}
+function readyRead(){var no=0,ans=0;for(var i=0;i<6;i++){var v=state['rd'+i];if(v)ans++;if(v==='no')no++}var m=document.getElementById('readyMsg');if(ans<6){m.textContent='Answer all six to see your read.';return}m.textContent=no>=2?'Two or more "Not yet." Make fixing your weakest area one of your Q1 rocks. Growth goals come after the floor is solid.':(no===1?'One "Not yet." Plan the year, and make sure one rock repairs that area.':'Your floor is solid. Plan big. This is your year to build, not just survive.')}
+document.addEventListener('input',function(e){var f=e.target;if(!f.dataset||!f.dataset.k)return;state[f.dataset.k]=f.type==='checkbox'?f.checked:f.value;save();progress()});
+document.addEventListener('change',function(e){var f=e.target;if(!f.dataset||!f.dataset.k)return;state[f.dataset.k]=f.type==='checkbox'?f.checked:f.value;save();progress()});
+function clearAll(){if(!confirm('Clear everything on this page and start over?'))return;state={};try{localStorage.removeItem(KEY)}catch(e){}fields.forEach(function(f){if(f.type==='radio'||f.type==='checkbox')f.checked=false;else f.value=f.defaultValue||''});progress();document.getElementById('saved').textContent=''}
+load();progress();
+</script>
+</body>
+</html>
